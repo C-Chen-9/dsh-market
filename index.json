@@ -1,0 +1,602 @@
+{
+  "format": 1,
+  "title": {
+    "en": "DeepSeek Harness Official Bundles",
+    "zh": "DSH 官方插件索引"
+  },
+  "description": {
+    "en": "Bundles shipped with the DeepSeek Harness desktop app.",
+    "zh": "DSH 桌面端自带的官方 bundle，全部来自 npm registry。"
+  },
+  "metadata": {
+    "categories": {
+      "core": {
+        "title": {
+          "en": "Core",
+          "zh": "基础"
+        }
+      },
+      "ui": {
+        "title": {
+          "en": "Web UI",
+          "zh": "界面"
+        }
+      },
+      "tools": {
+        "title": {
+          "en": "Tools",
+          "zh": "工具"
+        }
+      },
+      "experimental": {
+        "title": {
+          "en": "Experimental",
+          "zh": "实验"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "@deepseek-ai/dsh-acp-app",
+      "title": "Acp App",
+      "description": {
+        "en": "The dsh ACP profile bundle: automation-only JSON-RPC stdio and process lifecycle over dsh-base"
+      },
+      "author": "DeepSeek",
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "directory": "packages/bundle/acp-app"
+      },
+      "metadata": {
+        "category": "tools",
+        "keywords": []
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795006308,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-base",
+      "title": "Base",
+      "description": {
+        "en": "The shared dsh core as a profile bundle: the first patch layer of base-backed profiles, inserting core rows over the empty profile root",
+        "zh": "基础能力包：会话、模型、工具、权限、沙箱"
+      },
+      "author": "DeepSeek",
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "directory": "packages/bundle/base"
+      },
+      "metadata": {
+        "category": "core",
+        "keywords": []
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795006959,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-cua-bundle",
+      "title": "Cua",
+      "description": {
+        "en": "Optional macOS Computer Use and permission setup"
+      },
+      "author": "DeepSeek",
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "directory": "packages/experimental/cua-bundle"
+      },
+      "metadata": {
+        "category": "tools",
+        "keywords": []
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795006963,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-deepseek-chat-import",
+      "title": "Deepseek Chat Import",
+      "description": {
+        "en": "Import DeepSeek chat exports as stored Sessions in a chosen Workspace"
+      },
+      "author": "DeepSeek",
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "directory": "packages/experimental/deepseek-chat-import"
+      },
+      "metadata": {
+        "category": "tools",
+        "keywords": []
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007120,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-auto-review",
+      "title": "Auto Review",
+      "description": {
+        "en": "Per-tool LLM authorization review for the DeepSeek Harness Auto permission preset"
+      },
+      "author": "DeepSeek",
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "directory": "packages/experimental/auto-review"
+      },
+      "metadata": {
+        "category": "experimental",
+        "keywords": []
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007064,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-badge-skill-bundle",
+      "title": "Badge Skill",
+      "description": {
+        "en": "Let agents add a “powered by dsh” badge to documents, pull requests, and other outputs.",
+        "zh": "输出加 powered by dsh 徽章"
+      },
+      "author": "DeepSeek",
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "directory": "packages/experimental/badge-skill-bundle"
+      },
+      "metadata": {
+        "category": "experimental",
+        "keywords": []
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007012,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-cot-translation-bundle",
+      "title": "Cot Translation",
+      "description": {
+        "en": "Experimental machine translation of expanded reasoning",
+        "zh": "推理过程机翻成中文"
+      },
+      "author": "DeepSeek",
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "directory": "packages/experimental/cot-translation-bundle"
+      },
+      "metadata": {
+        "category": "experimental",
+        "keywords": []
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007026,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-forge-bundle",
+      "title": "Forge",
+      "description": {
+        "en": "Experimental change request panel and worktree option for Sessions in Git repositories",
+        "zh": "Git 变更请求面板 + worktree 选项"
+      },
+      "author": "DeepSeek",
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "directory": "packages/experimental/forge-bundle"
+      },
+      "metadata": {
+        "category": "experimental",
+        "keywords": []
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007006,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-inspector-profile",
+      "title": "Inspector Profile",
+      "description": {
+        "en": "Optional Web bundle for raw Session logs and Chat node inspection"
+      },
+      "author": "DeepSeek",
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "directory": "packages/experimental/inspector-profile"
+      },
+      "metadata": {
+        "category": "experimental",
+        "keywords": []
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007028,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-liveshare",
+      "title": "Liveshare",
+      "description": {
+        "en": "Opt-in LiveShare host bundle: share a Session through a separate Relay at the view or bounded-write tier, with forking and attachment uploads as independent switches"
+      },
+      "author": "DeepSeek",
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "directory": "packages/experimental/liveshare"
+      },
+      "metadata": {
+        "category": "experimental",
+        "keywords": []
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007087,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-plugin-market-bundle",
+      "title": "Plugin Market",
+      "description": {
+        "en": "Experimental custom plugin indexes: a Discover tab that browses and installs bundles from plugin indexes",
+        "zh": "插件市场：Discover 页签 + plugin_market 工具"
+      },
+      "author": "DeepSeek",
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "directory": "packages/experimental/plugin-market-bundle"
+      },
+      "metadata": {
+        "category": "experimental",
+        "keywords": []
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007135,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-ralph-bundle",
+      "title": "Ralph",
+      "description": {
+        "en": "Run explicitly requested repeated work with fresh agents.",
+        "zh": "重复任务换新 agent 跑"
+      },
+      "author": "DeepSeek",
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "directory": "packages/experimental/ralph-bundle"
+      },
+      "metadata": {
+        "category": "experimental",
+        "keywords": []
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007173,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-session-search",
+      "title": "Session Search",
+      "description": {
+        "en": "Give agents tools to search and read earlier sessions from the current workspace."
+      },
+      "author": "DeepSeek",
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "directory": "packages/experimental/session-search"
+      },
+      "metadata": {
+        "category": "experimental",
+        "keywords": []
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007120,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-session-titles-bundle",
+      "title": "Session Titles",
+      "description": {
+        "en": "Refresh session titles as new human prompts arrive.",
+        "zh": "标题随新提问自动刷新"
+      },
+      "author": "DeepSeek",
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "directory": "packages/experimental/session-titles-bundle"
+      },
+      "metadata": {
+        "category": "experimental",
+        "keywords": []
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007130,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-terminal-bundle",
+      "title": "Terminal",
+      "description": {
+        "en": "Let the agent run long-lived commands in terminals you can watch in the sidebar.",
+        "zh": "侧栏长驻终端，agent 可跑长时间命令"
+      },
+      "author": "DeepSeek",
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "directory": "packages/experimental/terminal-bundle"
+      },
+      "metadata": {
+        "category": "experimental",
+        "keywords": []
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007106,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-tool-worktree",
+      "title": "Tool Worktree",
+      "description": {
+        "en": "Model tool that creates and enters a new Git worktree"
+      },
+      "author": "DeepSeek",
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "directory": "packages/experimental/tool-worktree"
+      },
+      "metadata": {
+        "category": "experimental",
+        "keywords": []
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007001,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-voice-input-bundle",
+      "title": "Voice Input",
+      "description": {
+        "en": "Experimental voice input with local SenseVoice; downloads its runtime on first use",
+        "zh": "语音输入（首次使用下载 SenseVoice 运行时）"
+      },
+      "author": "DeepSeek",
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "directory": "packages/experimental/voice-input-bundle"
+      },
+      "metadata": {
+        "category": "experimental",
+        "keywords": []
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007126,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-headless",
+      "title": "Headless",
+      "description": {
+        "en": "The dsh one-shot bundle: a direct core Agent/Session runner over dsh-base with no Host, HTTP, or browser layer"
+      },
+      "author": "DeepSeek",
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "directory": "packages/bundle/headless"
+      },
+      "metadata": {
+        "category": "tools",
+        "keywords": []
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007304,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-personalized-recommendations",
+      "title": "Personalized Recommendations",
+      "description": {
+        "en": "Personalized pages and built-in plugin recommendations offered as cards below answers",
+        "zh": "动作卡片、创建引导卡、插件推荐卡"
+      },
+      "author": "DeepSeek",
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "directory": "packages/experimental/personalized-recommendations"
+      },
+      "metadata": {
+        "category": "ui",
+        "keywords": []
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007218,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-sdk-app",
+      "title": "Sdk App",
+      "description": {
+        "en": "The dsh SDK profile bundle: stdio JSON-RPC serving and process lifecycle over dsh-base"
+      },
+      "author": "DeepSeek",
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "directory": "packages/bundle/sdk-app"
+      },
+      "metadata": {
+        "category": "tools",
+        "keywords": []
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007267,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-sdk-minimal",
+      "title": "Sdk Minimal",
+      "description": {
+        "en": "The standalone minimal SDK profile bundle: JSON-RPC, one DeepSeek adapter, persistent shell, and JSONL sessions"
+      },
+      "author": "DeepSeek",
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "directory": "packages/bundle/sdk-minimal"
+      },
+      "metadata": {
+        "category": "tools",
+        "keywords": []
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007317,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-web-app",
+      "title": "Web App",
+      "description": {
+        "en": "The dsh browser-surface bundle: the web patch layer over dsh-base plus the runtime glue plugin (frontend dist serving, bash runtime variables, URL line)",
+        "zh": "Web/桌面端界面包：聊天、侧栏、设置、文件预览"
+      },
+      "author": "DeepSeek",
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "directory": "packages/bundle/web-app"
+      },
+      "metadata": {
+        "category": "core",
+        "keywords": []
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795008006,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    }
+  ]
+}
